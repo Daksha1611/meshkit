@@ -18,7 +18,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOCS = ["README.md", "PITCH.md"]
+DOCS = ["README.md", "PITCH.md", "EXPLANATION.md"]
 
 
 def result_values():

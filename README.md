@@ -204,6 +204,8 @@ and pixel of the committed run from an Intel laptop. Getting there took some wor
 [DEVLOG.md](DEVLOG.md).
 
 The development log, with the bugs and surprises met along the way, is in [DEVLOG.md](DEVLOG.md).
+New to the topic? [EXPLANATION.md](EXPLANATION.md) explains the whole project from zero, with worked
+examples, a glossary of every term and a list of likely viva questions.
 
 ## References
 
